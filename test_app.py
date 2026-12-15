@@ -1,3 +1,5 @@
 import app
 
-assert app.add(2, 3) == 5
+result = app.add(2, 3)
+print("2 + 3 =", result)
+assert result == 5
